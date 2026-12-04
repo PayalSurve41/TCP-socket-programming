@@ -55,3 +55,6 @@ Students should implement the following components:
    Demonstrate the behavior of the Ricart–Agrawala algorithm when a participating node becomes unavailable or a communication connection is interrupted, and analyze the resulting impact on mutual exclusion, progress, and termination.
 
 commands
+gcc tcp_socket.c -o tcp_socket
+./tcp_socket 1 5001 no.of node you want to connect
+
